@@ -1,132 +1,53 @@
-# CarGame - IMU
+# Car Game - IMU
 
-This repository contains the development of a Unity-based car simulation controlled using an **Inertial Measurement Unit (IMU)**. The project demonstrates the integration of real-time sensor data with Unity to create an interactive vehicle control system for simulation and research purposes.
+> A Unity city racing game, intended as the base for driving with an IMU motion sensor.
 
----
+The game currently has a drivable car, AI opponents and a race with a countdown start. The goal is to steer it with an Inertial Measurement Unit. **The sensor input is not in this repository yet, so the car is driven by keyboard.**
 
-# About
+## Features
 
-The purpose of this repository is to explore the integration of IMU sensor data into a Unity application for real-time vehicle control. The project focuses on acquiring sensor data, processing orientation values, and translating those values into smooth and responsive vehicle movement.
+- `WheelCollider` car physics with acceleration, steering and braking
+- AI opponents that follow waypoints
+- Countdown start and finish-line screen
+- Main menu with an orbiting camera
+- Day, night and overcast city scenes
 
-This repository serves as both a learning resource and a portfolio project, showcasing practical experience in Unity development, sensor integration, serial communication, and real-time data visualization.
+## Controls
 
----
+| Action | Input |
+| --- | --- |
+| Accelerate / reverse | W / S |
+| Steer | A / D |
+| Brake | Space |
 
-# Technologies
+## Files
 
-* Unity
-* C#
-* IMU Sensor
-* Serial Communication
-* Visual Studio / Visual Studio Code
-* Git
-* GitHub
+- `Assets/Script/Player/` - player car controller and waypoints
+- `Assets/Script/Opponent Car/` - AI driving
+- `Assets/Script/UI/` - countdown, finish screen and menu camera
+- `Assets/Script/Core/SceneLoader.cs` - scene loading
+- `Script/` - a second copy of the scripts outside the Unity project
 
----
-
-# Repository Structure
-
-```text
-CarGame-IMU/
-│
-├── Assets/
-├── Packages/
-├── ProjectSettings/
-├── Documentation/
-└── README.md
-```
-
-> The directory structure may evolve as additional features and improvements are implemented.
-
----
-
-# Getting Started
-
-## Prerequisites
-
-* Unity Hub
-* Appropriate Unity Editor version (refer to the project settings)
-* Visual Studio 2022 or Visual Studio Code
-* IMU Sensor
-* Serial communication driver (if required)
-
-## Installation
-
-Clone the repository:
+## Getting started
 
 ```bash
 git clone https://github.com/DURKESH-KUMAR/CarGame-IMU.git
+cd CarGame-IMU
 ```
 
-Open Unity Hub, add the cloned project, and open it using the required Unity Editor version.
+1. Install Unity **6000.4.7f1** through Unity Hub.
+2. In Unity Hub choose **Add project from disk** and select the project folder.
+3. Open `Assets/Scenes/MainMenu.unity` and press **Play**.
 
----
+## Planned
 
-# Repository Contents
+- Read IMU orientation data, for example over serial
+- Map tilt to steering and acceleration
 
-The repository may include:
+## License
 
-* IMU sensor integration
-* Real-time serial data acquisition
-* Vehicle movement and steering control
-* Data parsing and processing
-* UI for displaying sensor values
-* Real-time parameter visualization
-* Camera system
-* Physics-based vehicle controller
-* Documentation and implementation notes
+Shared for educational and portfolio purposes. Unless otherwise specified, all content remains the property of the repository owner.
 
----
+## Author
 
-# Objectives
-
-The primary objectives of this repository are to:
-
-* Integrate IMU sensor data with Unity.
-* Process real-time serial communication.
-* Implement physics-based vehicle movement.
-* Visualize live sensor data within the game.
-* Apply clean and modular C# programming practices.
-* Demonstrate practical hardware and software integration.
-
----
-
-# Screenshots
-
-Gameplay screenshots and demonstrations can be added to this section as development progresses.
-
-Example:
-
-```text
-docs/images/menu.png
-docs/images/gameplay.png
-docs/images/imu-dashboard.png
-```
-
----
-
-# Contributing
-
-Contributions, suggestions, and improvements are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Push the branch.
-5. Submit a Pull Request.
-
----
-
-# License
-
-This repository is intended for educational and portfolio purposes. Unless otherwise specified, all content remains the property of the repository owner.
-
----
-
-# Author
-
-**Durkesh Kumar S**
-
-GitHub: https://github.com/DURKESH-KUMAR
-
-LinkedIn: https://www.linkedin.com/in/durkeshkumar
+**Durkesh Kumar S** - [GitHub](https://github.com/DURKESH-KUMAR) | [LinkedIn](https://www.linkedin.com/in/durkeshkumar)
